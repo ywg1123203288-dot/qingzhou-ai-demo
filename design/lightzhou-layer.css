@@ -1,0 +1,80 @@
+@import "./tokens.css";
+
+.lightzhou-layer {
+  background: var(--lightzhou-bg);
+  color: var(--text-primary);
+}
+
+.lightzhou-card {
+  background: var(--surface-primary);
+  border-radius: var(--radius-sm);
+  padding: var(--space-12);
+}
+
+.lightzhou-card--soft {
+  background: var(--surface-secondary);
+}
+
+.lightzhou-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 20px;
+  padding: 2px 6px;
+  border-radius: var(--radius-pill);
+  background: #eef4ff;
+  color: var(--accent-blue);
+  font-size: var(--font-xs);
+  line-height: 1;
+}
+
+.lightzhou-title {
+  color: var(--text-primary);
+  font-size: var(--font-lg);
+  line-height: var(--line-tight);
+}
+
+.lightzhou-caption {
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+  line-height: var(--line-normal);
+}
+
+.lightzhou-meta {
+  color: var(--text-tertiary);
+  font-size: var(--font-sm);
+  line-height: var(--line-normal);
+}
+
+.lightzhou-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 var(--space-12);
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--accent-green);
+  color: var(--text-on-accent);
+  font-size: var(--font-md);
+}
+
+.lightzhou-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--sheet-height);
+  background: var(--lightzhou-bg);
+  border-top-left-radius: var(--radius-lg);
+  border-top-right-radius: var(--radius-lg);
+  padding: var(--space-12);
+}
+
+/*
+ * 轻舟层硬性规则
+ * 1. 可以使用卡片，但只允许弱卡片
+ * 2. 不允许游戏化按钮、进度条、排行榜式夸张表现
+ * 3. 不允许复杂装饰压过信息
+ * 4. 风格目标是“能力层”，而不是独立 App 壳子
+ */

@@ -1,0 +1,53 @@
+:root {
+  --qq-bg: #ececef;
+  --lightzhou-bg: #fbf7f1;
+
+  --surface-primary: #ffffff;
+  --surface-secondary: #f8f9fb;
+  --surface-muted: #f3f4f6;
+
+  --text-primary: #111111;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --text-on-accent: #ffffff;
+
+  --accent-red: #ff4d4f;
+  --accent-blue: #3b82f6;
+  --accent-green: #7fa68a;
+  --accent-gold: #d6b56d;
+
+  --notice-bg: #fff6f7;
+  --highlight-bg: #f5f8ff;
+  --divider-color: #e9eaee;
+  --overlay-scrim: rgba(17, 17, 17, 0.14);
+
+  --radius-none: 0px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --font-xs: 10px;
+  --font-sm: 12px;
+  --font-md: 14px;
+  --font-lg: 16px;
+  --font-xl: 20px;
+
+  --line-tight: 1.2;
+  --line-normal: 1.5;
+
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+
+  --border-thin: 1px;
+  --sheet-height: 40vh;
+  --transition-fast: 160ms ease;
+}

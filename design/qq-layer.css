@@ -1,0 +1,141 @@
+@import "./tokens.css";
+
+.qq-layer {
+  background: var(--qq-bg);
+  color: var(--text-primary);
+}
+
+.qq-screen {
+  background: var(--qq-bg);
+  min-height: 100%;
+}
+
+.qq-section {
+  background: var(--surface-primary);
+  border-radius: var(--radius-none);
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.qq-section + .qq-section {
+  margin-top: var(--space-12);
+}
+
+.qq-notice-bar {
+  height: 32px;
+  background: var(--notice-bg);
+  border-bottom: var(--border-thin) solid var(--divider-color);
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  padding: 0 var(--space-12);
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+}
+
+.qq-badge {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 var(--space-6);
+  border-radius: var(--radius-pill);
+  background: var(--accent-red);
+  color: var(--text-on-accent);
+  font-size: var(--font-xs);
+  line-height: 20px;
+  text-align: center;
+}
+
+.qq-chat-bubble {
+  background: var(--surface-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: var(--space-12);
+  color: var(--text-primary);
+  line-height: var(--line-normal);
+}
+
+.qq-chat-bubble--highlight {
+  background: var(--highlight-bg);
+}
+
+.qq-setting-item {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+  padding: var(--space-14) var(--space-16);
+  background: var(--surface-primary);
+  border-bottom: var(--border-thin) solid var(--divider-color);
+}
+
+.qq-setting-item:last-child {
+  border-bottom: none;
+}
+
+.qq-setting-item__copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.qq-setting-item__title {
+  color: var(--text-primary);
+  font-size: var(--font-md);
+  line-height: var(--line-tight);
+}
+
+.qq-setting-item__description {
+  margin-top: var(--space-4);
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+  line-height: var(--line-normal);
+}
+
+.qq-setting-item__value {
+  color: var(--text-tertiary);
+  font-size: var(--font-sm);
+  white-space: nowrap;
+}
+
+.qq-setting-item__arrow {
+  color: var(--text-tertiary);
+  font-size: var(--font-lg);
+  line-height: 1;
+}
+
+.qq-toggle {
+  width: 42px;
+  height: 24px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-muted);
+  position: relative;
+  transition: background var(--transition-fast);
+}
+
+.qq-toggle::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--surface-primary);
+  transition: transform var(--transition-fast);
+}
+
+.qq-toggle[data-checked="true"] {
+  background: var(--accent-blue);
+}
+
+.qq-toggle[data-checked="true"]::after {
+  transform: translateX(18px);
+}
+
+/*
+ * QQ 层硬性规则
+ * 1. 不允许卡片化
+ * 2. 不允许阴影
+ * 3. 不允许过强视觉主张
+ * 4. 轻舟能力在 QQ 层中必须表现为“接入”而不是“替代”
+ */
